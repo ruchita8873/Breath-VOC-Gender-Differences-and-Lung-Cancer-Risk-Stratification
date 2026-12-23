@@ -1,0 +1,16 @@
+numpy
+pandas
+openpyxl
+scipy>=1.11
+statsmodels
+scikit-learn
+imbalanced-learn
+matplotlib
+seaborn
+networkx
+umap-learn
+torch
+pytorch-tabnet
+tensorflow
+optuna
+shap
